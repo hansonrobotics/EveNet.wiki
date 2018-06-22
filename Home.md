@@ -9,6 +9,6 @@ We expect that during the course of the project we will explore modifications to
 
 ## Outline
 
-* Model Emotions
-* Combine Emotions and Utterances
-* Include Head Movements
+* Collect Training Set for the model
+* Model Emotions (include facial expression and head movement)
+* Model the mouth movements based on the spoken words 
