@@ -6,6 +6,6 @@
 
 * [Installation](https://github.com/singnet/EveNet/wiki/Installation)
 
-**Project Outline**
+**Docs**
 
-* [Task 1]()
+* [NN Architectures](https://github.com/singnet/EveNet/wiki/NN-Architectures)
