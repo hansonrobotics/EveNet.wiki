@@ -1,7 +1,7 @@
 # Welcome to the EveNet wiki!
 
 
-[WaveNet](https://deepmind.com/blog/wavenet-generative-model-raw-audio/) models have been successful in generating human voice in Text-to-Speech systems. Here we attempt to apply a similar approach to generate facial animations based on a sequence of [utterances, emotions, movements] combinations.
+[WaveNet](https://deepmind.com/blog/wavenet-generative-model-raw-audio/) models have been successful in generating human voice in Text-to-Speech systems. Here we apply a similar approach to generate facial animations based on a sequence of [utterances, emotions, movements] combinations.
 
 Our starting point will be [ibab's TensorFlow implementation of WaveNet](https://github.com/ibab/tensorflow-wavenet).
 
